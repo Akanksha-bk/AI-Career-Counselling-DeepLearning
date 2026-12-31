@@ -1,98 +1,70 @@
 # AI-Based Career Counselling System with Aptitude Assessment and Deep Learning
 
-## 📌 Project Overview
+## Project Overview
 
-The AI-Based Career Counselling System is a web-based application designed to help students identify suitable career paths based on their aptitude, academic performance, technical skills, interests, and preferences.
+The AI-Based Career Counselling System is a web-based application designed to help students identify suitable career paths based on their academic performance, aptitude, technical skills, interests, and preferences.
 
-The system conducts an online aptitude assessment and uses Artificial Intelligence and Deep Learning techniques to analyze the student's profile and recommend suitable career options.
+The application provides online assessments, personalized career recommendations, strengths and weaknesses analysis, skill-gap identification, and learning roadmaps.
 
-The system also provides personalized career recommendations, strengths and weaknesses, skill-gap analysis, and suggested learning paths.
+It also incorporates security and privacy mechanisms to protect student information.
 
-Security is an important component of the system. Student information is protected using secure authentication, password hashing, role-based access control, input validation, and secure communication.
+## Objectives
 
----
+- Conduct online aptitude and domain-based assessments.
+- Analyze academic performance and student abilities.
+- Evaluate technical skills and career interests.
+- Apply machine learning and deep learning techniques for career prediction.
+- Generate personalized career recommendations.
+- Identify strengths, weaknesses, and skill gaps.
+- Suggest personalized learning paths.
+- Protect student information through security mechanisms.
 
-## 🎯 Objectives
+## Key Features
 
-- Conduct an online aptitude assessment.
-- Analyze student aptitude and academic performance.
-- Analyze technical skills and career interests.
-- Use Deep Learning for career prediction.
-- Provide personalized career recommendations.
-- Identify strengths and weaknesses.
-- Identify skill gaps.
-- Suggest suitable learning paths.
-- Protect student data using security mechanisms.
+- Student registration and login
+- Secure authentication and password management
+- Student profile management
+- Adaptive aptitude assessments
+- Academic performance analysis
+- Interest and domain assessments
+- Deep learning-based career prediction
+- Personalized career recommendations
+- Career comparison
+- Strength and weakness analysis
+- Skill-gap analysis
+- Personalized learning roadmaps
+- PDF report generation
+- Admin dashboard
+- Student privacy management
+- Security monitoring and audit logging
 
----
+## Deep Learning and Machine Learning
 
-## 🚀 Key Features
+The system uses student assessment information and profile features to support career recommendations.
 
-- Student Registration and Login
-- Secure Authentication
-- Student Profile Management
-- Online Aptitude Test
-- Aptitude Score Analysis
-- Deep Learning-Based Career Prediction
-- Career Recommendation
-- Strength and Weakness Analysis
-- Skill-Gap Analysis
-- Personalized Learning Roadmap
-- Secure Student Data Management
-- Admin Dashboard
+The project includes:
 
----
+- Data preprocessing and validation
+- Dataset generation
+- Baseline Random Forest model
+- Deep learning model
+- Model evaluation and comparison
+- Career scoring and recommendation mechanisms
 
-## 🧠 Deep Learning
+Evaluation includes metrics such as accuracy, precision, recall, and F1-score.
 
-The system uses a Deep Learning model to analyze multiple student features such as:
+## Security Features
 
-- Aptitude scores
-- Academic performance
-- Technical skills
-- Career interests
-- Personality/preferences
-- Problem-solving performance
-
-The model predicts suitable career categories and generates ranked career recommendations.
-
-### Proposed Model
-
-Input Features  
-↓  
-Data Preprocessing  
-↓  
-Dense Neural Network  
-↓  
-ReLU Activation  
-↓  
-Dropout  
-↓  
-Dense Layer  
-↓  
-Softmax Output  
-↓  
-Career Prediction
-
----
-
-## 🔐 Security Features
-
-- Secure user authentication
-- Password hashing using bcrypt/Argon2
-- JWT/session-based authentication
+- Secure password hashing
+- AES-256-GCM encryption
 - Role-based access control
 - Input validation
-- SQL injection prevention
-- XSS protection
-- CSRF protection where applicable
-- HTTPS/TLS
-- Secure database configuration
-- No plaintext password storage
+- Student data privacy management
+- Audit logging
+- Anomaly detection
+- Protection against unauthorized student data access
 
----
-
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Component | Technology |
 |---|---|
@@ -100,29 +72,93 @@ Career Prediction
 | Backend | Python, Flask |
 | Machine Learning | Scikit-learn |
 | Deep Learning | TensorFlow / Keras |
-| Database | MySQL / PostgreSQL |
+| Database | MySQL, SQLite for testing |
 | Data Processing | Pandas, NumPy |
-| Security | JWT, bcrypt/Argon2, HTTPS |
-| Visualization | Matplotlib / Plotly |
-| Development | VS Code |
+| Security | Cryptography, password hashing |
+| Testing | Pytest |
 | Version Control | Git, GitHub |
 
----
-
-## 📂 Project Structure
+## Project Structure
 
 ```text
 AI-Career-Counselling-DeepLearning/
 │
-├── frontend/
-├── backend/
-├── model/
-├── dataset/
-├── database/
-├── tests/
-├── screenshots/
-├── docs/
+├── database/              # Database models and initialization
+├── docs/                  # Project and security documentation
+├── ml/                    # Machine learning and deep learning
+│   └── saved_models/      # Trained model files and metadata
+├── routes/                # Flask application routes
+├── security/              # Security and privacy modules
+├── services/              # Business logic and recommendation services
+├── static/                # CSS and JavaScript files
+├── templates/             # HTML templates
+├── tests/                 # Automated test cases
 │
+├── app.py
+├── config.py
 ├── requirements.txt
-├── README.md
-└── .gitignore
+├── .env.example
+├── .gitignore
+└── README.md
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/Akanksha-bk/AI-Career-Counselling-DeepLearning.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd AI-Career-Counselling-DeepLearning
+```
+
+3. Create and activate a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+4. Install the dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+5. Create your local environment configuration using `.env.example` as a reference. Configure the required secret keys, encryption key, database connection, and API credentials. Never upload your actual `.env` file.
+
+6. Initialize the database and run the application according to the project configuration.
+
+## Running Tests
+
+Execute the automated test suite:
+
+```bash
+python -m pytest -v
+```
+
+## Team Contributions
+
+This project was developed collaboratively as part of the final-year B.Tech Computer Science and Engineering project.
+
+**Team Members:**
+- Akanksha B K
+- Pooja Shivakumar Yalawar
+- Manasa K M
+
+**Source Repository:** [CareerCompass](https://github.com/poojayalawar8-bit/CareerCompass)
+
+The implementation includes contributions from the project team. The original source repository is acknowledged here.
+
+## Project Status
+
+Final-year B.Tech Computer Science and Engineering project.
