@@ -71,7 +71,7 @@ Evaluation includes metrics such as accuracy, precision, recall, and F1-score.
 | Frontend | HTML, CSS, JavaScript |
 | Backend | Python, Flask |
 | Machine Learning | Scikit-learn |
-| Deep Learning | TensorFlow / Keras |
+| Deep Learning | Scikit-learn MLPClassifier |
 | Database | MySQL, SQLite for testing |
 | Data Processing | Pandas, NumPy |
 | Security | Cryptography, password hashing |
@@ -136,7 +136,7 @@ python -m pip install -r requirements.txt
 
 5. Create your local environment configuration using `.env.example` as a reference. Configure the required secret keys, encryption key, database connection, and API credentials. Never upload your actual `.env` file.
 
-6. Initialize the database and run the application according to the project configuration.
+6. Initialize the database with `python database/init_db.py`, then run `python app.py` and open http://127.0.0.1:5000.
 
 ## Running Tests
 
@@ -145,6 +145,18 @@ Execute the automated test suite:
 ```bash
 python -m pytest -v
 ```
+
+## Screenshots
+
+![Landing page](screenshots/01-landing-page.png)
+![Engineering branches](screenshots/02-engineering-branches.png)
+![CSE specializations](screenshots/03-cse-specializations.png)
+![Student dashboard](screenshots/04-student-dashboard.png)
+![Aptitude question](screenshots/05-aptitude-question.png)
+![Answer feedback](screenshots/06-answer-feedback.png)
+![Career match report](screenshots/07-career-match-report.png)
+![Skill gap analysis](screenshots/08-skill-gap-analysis.png)
+![Learning plan](screenshots/09-learning-plan.png)
 
 ## Team Contributions
 
